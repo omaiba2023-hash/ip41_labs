@@ -84,7 +84,6 @@ try {
     console.error("Переприсвоєння person ->", e.name + ":", e.message);
 }
 
-// Замороження об'єкта за допомогою Object.freeze()
 Object.freeze(person);
 person.age = 50;      // Не спрацює (у звичайному режимі просто ігнорується, у 'use strict' буде TypeError)
 person.country = "USA"; // Не додасться
