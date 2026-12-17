@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>World Trivia — Test Your Knowledge</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <nav aria-label="Main navigation">
+            <ul class="nav-list">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#trivia">Trivia</a></li>
+                <li><a href="#categories">Categories</a></li>
+                <li><a href="#scores">Scores</a></li>
+                <li><a href="#subscribe">Subscribe</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="section-block">
+            <h1>Welcome to World Trivia</h1>
+            <p>
+                World Trivia is an interactive platform for curious minds. Explore fascinating facts from around the globe,
+                challenge yourself across multiple categories, compete with players worldwide, and track your highest scores.
+            </p>
+        </section>
+
+        <!-- Trivia Section -->
+        <section id="trivia" class="section-block">
+            <h2>Featured Trivia</h2>
+
+            <article class="trivia-item">
+                <img src="https://via.placeholder.com/150x100/065463/ffffff?text=Geography" alt="World map illustrating geography trivia">
+                <div>
+                    <h3>Geography Fact</h3>
+                    <p>Canada has more lakes than the rest of the world combined — over 2 million lakes cover nearly 9% of the country.</p>
+                </div>
+            </article>
+
+            <article class="trivia-item">
+                <img src="https://via.placeholder.com/150x100/0654b3/ffffff?text=Science" alt="Atom icon illustrating science trivia">
+                <div>
+                    <h3>Science Fact</h3>
+                    <p>A day on Venus is longer than a year on Venus. It takes 243 Earth days to rotate once, and only 225 Earth days to orbit the Sun.</p>
+                </div>
+            </article>
+
+            <article class="trivia-item">
+                <img src="https://via.placeholder.com/150x100/333333/ffffff?text=History" alt="Ancient monument illustrating history trivia">
+                <div>
+                    <h3>History Fact</h3>
+                    <p>Oxford University is older than the Aztec Empire. Teaching began at Oxford in 1096, while Tenochtitlan was founded in 1325.</p>
+                </div>
+            </article>
+        </section>
+
+        <section id="categories" class="section-block">
+            <h2>Categories</h2>
+            <ul class="categories-list">
+                <li><a href="#trivia" aria-label="Explore Geography trivia">Geography</a></li>
+                <li><a href="#trivia" aria-label="Explore Science trivia">Science</a></li>
+                <li><a href="#trivia" aria-label="Explore History trivia">History</a></li>
+                <li><a href="#trivia" aria-label="Explore Technology trivia">Technology</a></li>
+                <li><a href="#trivia" aria-label="Explore Literature trivia">Literature</a></li>
+                <li><a href="#trivia" aria-label="Explore Sports trivia">Sports</a></li>
+            </ul>
+        </section>
+
+        <section id="scores" class="section-block">
+            <h2>Top Scores</h2>
+            <div class="table-wrapper">
+                <table class="scores-table">
+                    <caption class="sr-only">Leaderboard of top World Trivia players</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Rank</th>
+                            <th scope="col">Name</th>
+                            <th scope="col">Score</th>
+                            <th scope="col">Country</th>
+                            <th scope="col">Category</th>
+                            <th scope="col">Date</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>1</td>
+                            <td>Olena Koval</td>
+                            <td>980</td>
+                            <td>Ukraine</td>
+                            <td>Geography</td>
+                            <td>2026-12-10</td>
+                        </tr>
+                        <tr>
+                            <td>2</td>
+                            <td>Maksym Boyko</td>
+                            <td>945</td>
+                            <td>Ukraine</td>
+                            <td>Science</td>
+                            <td>2026-12-11</td>
+                        </tr>
+                        <tr>
+                            <td>3</td>
+                            <td>Anna Nowak</td>
+                            <td>920</td>
+                            <td>Poland</td>
+                            <td>History</td>
+                            <td>2026-12-12</td>
+                        </tr>
+                        <tr>
+                            <td>4</td>
+                            <td>Lucas Weber</td>
+                            <td>890</td>
+                            <td>Germany</td>
+                            <td>Technology</td>
+                            <td>2026-12-14</td>
+                        </tr>
+                        <tr>
+                            <td>5</td>
+                            <td>Emma Smith</td>
+                            <td>875</td>
+                            <td>UK</td>
+                            <td>Literature</td>
+                            <td>2026-12-15</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section id="subscribe" class="section-block">
+            <h2>Subscribe</h2>
+            <p>Never miss a daily brain teaser! Subscribe now to receive our daily challenge directly in your inbox.</p>
+            <button type="button" class="subscribe-btn" aria-label="Subscribe to Puzzle of the Day">
+                Puzzle of the Day
+            </button>
+        </section>
+
+        <section id="contact" class="section-block">
+            <h2>Contact Us</h2>
+            <p>Have a trivia question suggestion or feedback? Send us a message using the form below.</p>
+            <form class="contact-form" action="#" method="post">
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" placeholder="Enter your name" required>
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" placeholder="Enter your email" required>
+
+                <label for="message">Message:</label>
+                <textarea id="message" name="message" rows="5" placeholder="Write your message..." required></textarea>
+
+                <button type="submit" class="submit-btn" aria-label="Send contact message">Send Message</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 World Trivia. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
